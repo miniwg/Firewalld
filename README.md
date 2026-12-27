@@ -2,9 +2,9 @@
 
 A collection of custom firewalld service files.
 To install: As root copy the relevant service file to `/etc/firewalld/services` directory.  
-After you have copied the file into /etc/firewalld/services it takes about 5 seconds until the new service will be visible in firewalld. Some servers may require a restart of firewalld before the service becomes available:
+After you have copied the file into `/etc/firewalld/services` it takes about 5 seconds until the new service will be visible in firewalld. Some servers may require a restart of firewalld before the service becomes available:
 ```
-systemctl restart firewalld
+sudo firewall-cmd --reload
 ```
 You can check if the service is available by using the command:
 ```

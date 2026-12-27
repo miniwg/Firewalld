@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>Wazuh-Indexer</short>
+  <description>Wazuh cybersecurity platform
+  Created by Mini workgroups ltd
+  </description>
+  <port protocol="tcp" port="9200"/>
+  <port protocol="tcp" port="9300-9400"/>
+</service>

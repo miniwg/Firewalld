@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>Wazuh-Server Optional ports</short>
+  <description>Wazuh cybersecurity platform
+  Created by Mini workgroups ltd
+  </description>
+  <port protocol="udp" port="1514"/>
+</service>

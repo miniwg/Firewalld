@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>Wazuh-Server 5</short>
+  <description>Wazuh cybersecurity platform
+  Created by Mini workgroups ltd
+  </description>
+  <port protocol="tcp" port="1516"/>
+  <port protocol="tcp" port="1517"/>
+  <port protocol="udp" port="514"/>
+  <port protocol="tcp" port="55000"/>
+</service>

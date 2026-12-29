@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>MeshRelay</short>
+  <description>
+  A high-performance Push-to-Talk relay server, designed to work with the 
+  MeshRelay Android app. Routes voice and text messages between clients
+  over the internet.
+  Created by Mini workgroups ltd
+  </description>
+  <port protocol="udp" port="5000"/>
+</service>
